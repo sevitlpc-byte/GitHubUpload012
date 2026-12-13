@@ -79,13 +79,13 @@ public class Expedition {
     }
 
     public char[][] getMap() {
-        if (map.length == 0) {
+        if (this.map == null || this.map.length == 0) {
             return new char[0][0];
         }
-        char[][] copy = new char[map.length][map[0].length];
-        for (int r = 0; r < map.length; r++) {
-            for (int c = 0; c < map[0].length; c++) {
-                copy[r][c] = map[r][c];
+        char[][] copy = new char[this.map.length][this.map[0].length];
+        for (int r = 0; r < this.map.length; r++) {
+            for (int c = 0; c < this.map[0].length; c++) {
+                copy[r][c] = this.map[r][c];
             }
         }
         return copy;
